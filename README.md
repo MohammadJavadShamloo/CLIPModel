@@ -59,8 +59,8 @@ from torchvision import transforms
 
 1.  Clone the repository:
     ```sh
-    git clone https://github.com/yourusername/image-generation-with-clip.git
-    cd image-generation-with-clip
+    git clone https://github.com/MohammadJavadShamloo/CLIP.git
+    cd CLIP
     ```
     
 2.  Install dependencies:
